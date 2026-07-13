@@ -1,4 +1,4 @@
 interface:
-  display_name: "PDF to LaTeX Audit"
+  display_name: "PDF2TeX"
   short_description: "Convert PDFs to editable, verified LaTeX."
-  default_prompt: "Use $pdf-to-latex-audit to convert this PDF into an editable LaTeX source and verify formulas, numbering, and references."
+  default_prompt: "Use $pdf2tex to convert this PDF into an editable LaTeX source and verify formulas, numbering, and references."

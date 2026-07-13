@@ -1,9 +1,9 @@
 ---
-name: pdf-to-latex-audit
+name: pdf2tex
 description: Convert a technical or academic PDF into an editable LaTeX source and visually verify it against the original. Use for requests to recreate PDF text, equations, subscripts/superscripts, figures, original equation numbering, cross-references, page numbers, margins, or display-math alignment for pdflatex-compatible output.
 ---
 
-# PDF to LaTeX Audit
+# PDF2TeX
 
 Create an editable reconstruction, not a PDF image wrapper. Keep prose and equations as LaTeX source; insert only genuine figures as image files.
 
