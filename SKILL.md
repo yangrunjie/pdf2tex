@@ -7,6 +7,10 @@ description: Convert a technical or academic PDF into an editable LaTeX source a
 
 Create an editable reconstruction, not a PDF image wrapper. Keep prose and equations as LaTeX source; insert only genuine figures as image files.
 
+## Fidelity Rule
+
+Reproduce the source PDF exactly. Do not summarize, paraphrase, translate, correct, simplify, reorder, or silently normalize any source text. Preserve every word, punctuation mark, capitalization choice, and symbol unless the user explicitly requests a change. Reproduce each formula exactly as shown, including its terms, order, delimiters, signs, Greek letters, upper/lower case, and every subscript and superscript. When any content is ambiguous, inspect the PDF image and ask the user rather than guessing.
+
 ## Workflow
 
 1. Inspect the source PDF visually before transcribing. Extracted PDF text is only a search aid; do not trust it for subscripts, superscripts, Greek letters, signs, or layout.
@@ -28,6 +32,7 @@ Audit every numbered formula in original-number order.
 
 - Compare each symbol, index position, derivative index, accent, prime, bar, vector boldface, sign, and delimiter against the PDF image.
 - Treat `i`, `f`, `0`, coordinate labels, and propagation indices as significant superscripts/subscripts; never normalize them from OCR guesses.
+- Preserve upper/lower case and index placement literally; do not convert between covariant/contravariant-looking notation, equivalent expressions, or alternative symbol spellings without an explicit user instruction.
 - Check that every original number occurs once and only once in the source. Remove duplicate or auto-generated numbers.
 - For formulas with unnumbered intermediate derivation lines, retain the lines if they are in the PDF, but attach no extra number.
 - Check formulas that were compacted during an earlier pass: restore omitted equivalent forms, eigenvectors, boundary conditions, and definitions when they appear in the original.

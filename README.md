@@ -1,38 +1,45 @@
 # PDF2TeX
 
-`pdf2tex` is a Codex skill for reconstructing technical and academic PDFs as editable, `pdflatex`-compatible LaTeX sources. It focuses on text, equations, numbering, cross-references, and page layout rather than embedding PDF pages as images.
+[English](README.en.md)
 
-## What it checks
+`pdf2tex` 是一个 Codex skill，用于将技术或学术 PDF 重建为可编辑、可由 `pdflatex` 编译的 LaTeX 源文件。它关注正文、公式、编号、交叉引用和页面版式，而不是将 PDF 页面作为图片嵌入。
 
-- Editable prose, mathematics, and genuine figures
-- Original equation numbers and unnumbered displays
-- Subscripts, superscripts, signs, Greek letters, and delimiters
-- `\\ref{}`-based in-text equation references
-- Centered display equations without forced equals-sign alignment
-- Margins, page numbers, clipping, and accidental line breaks
+## 核心原则
 
-## Installation
+- 严格按原 PDF 逐字复现，不自行总结、改写、翻译、纠错、化简或调整顺序。
+- 公式必须与原文一致：项、顺序、括号、符号、大小写、上下标、正负号和编号均不得擅自改动。
+- 对不清楚的内容回看 PDF 图像确认；仍无法确认时向用户询问，不能凭 OCR 猜测。
 
-Place the `pdf2tex` directory in your Codex skills directory:
+## 校对内容
+
+- 可编辑的正文、数学公式和真实插图
+- 原公式编号与无编号公式
+- 上下标、正负号、希腊字母、分隔符和向量/张量记号
+- 基于 `\ref{}` 的公式交叉引用
+- 居中的显示公式，以及页边距、页码、溢出和错误换行
+
+## 安装
+
+将 `pdf2tex` 目录放入 Codex skills 目录：
 
 ```text
 ~/.codex/skills/pdf2tex/
 ```
 
-Restart or refresh Codex so it discovers the skill.
+随后重启或刷新 Codex，使其发现该 skill。
 
-## Example prompt
+## 示例提示词
 
 ```text
-Use $pdf2tex to convert this PDF into an editable LaTeX source. Preserve the original equation numbering and verify the rendered result page by page.
+使用 $pdf2tex 将这篇 PDF 转为可编辑的 LaTeX 源码。逐字、逐公式保留原文，不要总结或改写；保持原始公式编号，并逐页核对渲染结果。
 ```
 
-## Core workflow
+## 基本流程
 
-1. Visually inspect the PDF and transcribe it page by page.
-2. Use editable LaTeX for prose and mathematics; keep figures as images only when they are genuine figures.
-3. Assign original equation tags with `\\eqtag{n}` and reference them with `\\ref{eq:n}`.
-4. Keep short display formulas on one centered line; split only when review shows they do not fit.
-5. Compile with `pdflatex` twice, render the output PDF, and compare it with the source.
+1. 逐页视觉检查 PDF 并转录。
+2. 正文和公式均使用可编辑 LaTeX；仅真实插图使用图像文件。
+3. 用 `\eqtag{n}` 保留原始编号，并用 `\ref{eq:n}` 引用。
+4. 短公式单行居中；仅在视觉检查确认放不下时拆行。
+5. 用 `pdflatex` 编译两次，渲染输出后逐页与原 PDF 对照。
 
-See [SKILL.md](SKILL.md) for the full reusable workflow.
+完整工作流见 [SKILL.md](SKILL.md)。
