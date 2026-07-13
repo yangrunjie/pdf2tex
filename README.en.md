@@ -9,6 +9,7 @@
 - Reproduce the source PDF exactly. Do not summarize, paraphrase, translate, correct, simplify, or reorder content on your own.
 - Keep every formula identical to the source, including terms, order, delimiters, symbols, capitalization, superscripts, subscripts, signs, and numbering.
 - Resolve ambiguity by inspecting the PDF image. Ask the user when it remains unclear; never guess from OCR.
+- Never insert PDF pages, PDF crops, or screenshots into LaTeX as a substitute for transcription. Deliver editable LaTeX source for prose and formulas; retain images only for genuine non-text figures.
 
 ## What it checks
 

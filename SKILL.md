@@ -11,6 +11,8 @@ Create an editable reconstruction, not a PDF image wrapper. Keep prose and equat
 
 Reproduce the source PDF exactly. Do not summarize, paraphrase, translate, correct, simplify, reorder, or silently normalize any source text. Preserve every word, punctuation mark, capitalization choice, and symbol unless the user explicitly requests a change. Reproduce each formula exactly as shown, including its terms, order, delimiters, signs, Greek letters, upper/lower case, and every subscript and superscript. When any content is ambiguous, inspect the PDF image and ask the user rather than guessing.
 
+Never place a PDF page, PDF crop, or screenshot into the LaTeX document as a substitute for reconstruction. Deliver editable LaTeX source for all textual content and formulas. Use image files only for genuine non-text figures that cannot reasonably be represented as LaTeX source.
+
 ## Workflow
 
 1. Inspect the source PDF visually before transcribing. Extracted PDF text is only a search aid; do not trust it for subscripts, superscripts, Greek letters, signs, or layout.
