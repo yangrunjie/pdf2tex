@@ -1,4 +1,4 @@
 interface:
-  display_name: "PDF2TeX"
+  display_name: "个人PDF转LaTeX"
   short_description: "Convert PDFs to editable, verified LaTeX."
   default_prompt: "Use $pdf2tex to convert this PDF into an editable LaTeX source and verify formulas, numbering, and references."
